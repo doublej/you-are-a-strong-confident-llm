@@ -1,0 +1,23 @@
+[project]
+name = "you-are-a-strong-confident-llm"
+version = "0.1.0"
+description = "A Claude Code Self Help Tool"
+authors = [{ name = "Jurre-Jan Smit" }]
+requires-python = ">=3.12"
+dependencies = [
+    "click>=8.1.0",
+    "claude-agent-sdk>=0.1.0",
+    "pydantic>=2.0.0",
+]
+
+[project.scripts]
+you-are-a-strong-confident-llm = "you_are_a_strong_confident_llm.cli:main"
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
